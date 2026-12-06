@@ -1,7 +1,7 @@
 # Fase 5 – Evaluación Final POA · Problema 3: Reabastecimiento de inventario
 
 **Curso:** Fundamentos de Programación (213022) – UNAD  
-**Estudiante:** [Luis Miguel Muñoz Urrutia]
+**Estudiante:** Luis Miguel Muñoz Urrutia
 
 ## Descripción
 
