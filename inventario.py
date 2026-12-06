@@ -3,7 +3,7 @@
 # Curso: Fundamentos de Programación (213022)
 # Fase 5 - Evaluación Final POA
 # Problema 3: Reabastecimiento de inventario
-# Estudiante: [Luis Miguel Muñoz Urrutia]
+# Estudiante: Luis Miguel Muñoz Urrutia
 # ============================================================
 # Descripción:
 # El programa recorre una matriz de inventario y, para cada
